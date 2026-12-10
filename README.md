@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Vivek Gangavarapu</h1>
 
 <p align="center">
-  <a href="https://vivek-gangavarapu.vercel.app">
+  <a href="https://vivek-gangavarapu.pages.dev">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2EA44F&center=true&vCenter=true&width=720&lines=I+build+memory+for+LLM+agents;25+PRs+merged+in+Google+ADK+for+Go;My+gcd+and+lcm+functions+ship+in+Apache+Spark+4.5.0;GSoC+2026+%40+Apache+Software+Foundation" alt="Typing intro">
   </a>
 </p>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vivek-gangavarapu.vercel.app"><img src="https://img.shields.io/badge/website-vivek--gangavarapu-1f5fa8?style=for-the-badge" alt="Website"></a>
+  <a href="https://vivek-gangavarapu.pages.dev"><img src="https://img.shields.io/badge/website-vivek--gangavarapu-1f5fa8?style=for-the-badge" alt="Website"></a>
   <a href="https://summerofcode.withgoogle.com/programs/2026/projects/9OKlqIS9"><img src="https://img.shields.io/badge/GSoC_2026-Apache-F9AB00?style=for-the-badge&logo=google&logoColor=white" alt="GSoC 2026"></a>
   <a href="https://www.linkedin.com/in/vivek-gangavarapu"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"></a>
 </p>
